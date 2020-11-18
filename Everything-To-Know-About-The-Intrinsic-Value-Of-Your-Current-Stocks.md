@@ -1,0 +1,33 @@
+<p style="text-align: justify;">For those who are unaware, your current stocks' intrinsic value would be the actual payment you pay against the level of risk involved. There are many methods to know the real or intrinsic value of your stocks from the stock market.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">You can adjust your cash flows to know the intrinsic value of the invested stocks.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">There are methods to calculate the adjusted cash flows. These are:</p>
+<p style="text-align: justify;">Discounted rate</p>
+<p style="text-align: justify;">Under this method, the value investor uses the chosen company&rsquo;s WACC, the weighted average cost of capital. In this case, such a value investor can be you or an external help you hire.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">The WACC includes the risk-free rate and premium of the stock volatility into the equity risk premium rate.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">This approach conveys that risky stocks are a way to earn more profits or returns. But they are also highly volatile. This discounted cash flow method reduces the cash flow expectation from the upcoming invested stock in your portfolio.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Deciding the intrinsic value of the future stocks you are interested in depends on your risk appetite using this method.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Certainty factor</p>
+<p style="text-align: justify;">There is a probability which the <strong><a href="https://www.vintagevalueinvesting.com/best-investment-books-for-beginners/">value investing for beginners</a></strong> assigns to each cash flow from different stocks in their mind. Then they multiply the probability with the NPV or the net present value of the same stock.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">This method's actual discount rate is nothing but the risk-free rate associated with the concerned stock&rsquo;s cash flow. The discount rate here is also termed as the yield rate.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Challenges in calculating the intrinsic value of your stocks:</p>
+<p style="text-align: justify;">It is quite subjective</p>
+<p style="text-align: justify;">The value investor keeps on creating assumptions regarding the risk and returns expected from a particular stock. Therefore, the real NPV can change anytime and might not be close to the digits that arrived from the adjusted cash flow methods in advance.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">The calculation of the WACC factors is done separately</p>
+<p style="text-align: justify;">Each factor of the WACC is calculated differently and separately. There is no correlation where the calculation of the steps is concerned. Therefore, we can say that even the probability factor is subjective here.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Multiple investors arrive at different results</p>
+<p style="text-align: justify;">If you show your portfolio to multiple value investors, they will come to different numbers. They will be using different methods and ratios.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">After all, the intrinsic value calculation is based on multiple assumptions. These assumptions can be biased based on the perspective of the value investors. Therefore, there is no consistency in knowing whether the payment you are willing to pay for a stock is going to earn you real and expected profits or returns or not.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;"><strong>Conclusion:</strong></p>
+<p style="text-align: justify;">To know more in detail about the intrinsic value of your current or future stocks, refer to the link: <strong><a href="https://www.vintagevalueinvesting.com/best-investment-books-for-beginners/">https://www.vintagevalueinvesting.com/best-investment-books-for-beginners/</a></strong></p>
