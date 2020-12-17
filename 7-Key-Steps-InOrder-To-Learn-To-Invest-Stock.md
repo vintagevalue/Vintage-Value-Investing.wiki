@@ -1,0 +1,33 @@
+<p style="text-align: justify;">As your interest in investing in stocks rises, you must become familiar with 7 essential tips. These tips help you in getting ready to invest in a stock. These are explained below for your kind perusal.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Learn to study the market</p>
+<p style="text-align: justify;">Studying the market begins with knowledge of its opening and closing hours. Know the terminology of the stock market and its methodology is also critical. Then, you must watch the news every day.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Read investment books</p>
+<p style="text-align: justify;">Investment books like <strong><a href="https://www.vintagevalueinvesting.com/best-investment-books-for-beginners/">Warren Buffett Value Investing Book</a></strong>, Jeremy Siegel, and Benjamin Graham are worth reading. As a beginner, you must read them and know the utter basics of stock trading and investment.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">You can also mark important notes in each book so you can go back and memorize the same.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Open a trading account</p>
+<p style="text-align: justify;">Without a trading account, you cannot invest further in stock exchanges. For this, you need to hire a trusted broker or agency. It should be registered under the governmental regulatory authority. This will ensure that they are not fraud or there to siphon money off you.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Keep aside a certain amount of cash for investment</p>
+<p style="text-align: justify;">Investment should begin at a young age with a small amount. This way, you will learn how your money is working extra hours. In addition to that, while you invest extra money instead of spending it aimlessly at other places, you realize the importance of the same.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">You won&rsquo;t be risking too much of your funds either. That&rsquo;s because you are only investing in extra money which you might have spent anywhere else.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Read news and verify its authenticity</p>
+<p style="text-align: justify;">The market you study is notorious because of a lot of fake news. You have to be smart and learn how to verify the authenticity of the news.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">For this, you should follow the local newspaper, publications, or magazines. Study the graph of the companies to know if the current news can really impact their growth or not.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Sometimes, the news is there in the market simply to create hype. But it does not necessarily mean anything for the operations of the business where you want to invest.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Invest in mutual funds and SIPs</p>
+<p style="text-align: justify;">These must be done at a younger age. That&rsquo;s because it takes time for the mutual funds or SIPs to earn profits for you. These are meant for the long term to give you some capital gains. Therefore, at a younger age, you have lesser responsibilities to fulfil usually.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Make your financial goals</p>
+<p style="text-align: justify;">Ask a financial expert to make a plan for your financial goals. This way, you will know how much you want to invest in stocks and for how long.&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;"><strong>Conclusion:</strong></p>
+<p style="text-align: justify;">You can read and buy investment books from here <strong><a href="https://www.vintagevalueinvesting.com/best-investment-books-for-beginners/">https://www.vintagevalueinvesting.com/best-investment-books-for-beginners/</a></strong> These books educate you about these steps mentioned in the article in detail.&nbsp;</p>
